@@ -1,0 +1,1 @@
+cd /home/claude && python3 create_prd.py
